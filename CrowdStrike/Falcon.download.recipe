@@ -18,7 +18,7 @@
         <string>US</string>
     </dict>
     <key>MinimumVersion</key>
-    <string>0.5.0</string>
+    <string>3.0.0</string>
     <key>Process</key>
     <array>
         <dict>
@@ -33,6 +33,8 @@
             </dict>
         </dict>
         <dict>
+            <key>Processor</key>
+            <string>com.github.dcoobs.download.CSFalcon/CrowdStrikeDownloadAPIProvider</string>
             <key>Processor</key>
             <string>com.github.dcoobs.recipes.CrowdStrike/CrowdStrikeDownloadAPIProvider</string>
             <key>Arguments</key>
