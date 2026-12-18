@@ -35,8 +35,6 @@
         <dict>
             <key>Processor</key>
             <string>com.github.dcoobs.download.CSFalcon/CrowdStrikeDownloadAPIProvider</string>
-            <key>Processor</key>
-            <string>com.github.dcoobs.recipes.CrowdStrike/CrowdStrikeDownloadAPIProvider</string>
             <key>Arguments</key>
             <dict>
                 <key>client_id</key>
